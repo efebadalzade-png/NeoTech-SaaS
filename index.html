@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoTech SaaS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-black via-gray-950 to-blue-950 text-white overflow-x-hidden">
+
+  <!-- BACKGROUND GLOW -->
+  <div class="absolute w-[700px] h-[700px] bg-blue-500/20 blur-3xl rounded-full top-[-250px] left-[-200px]"></div>
+  <div class="absolute w-[600px] h-[600px] bg-purple-500/20 blur-3xl rounded-full bottom-[-250px] right-[-200px]"></div>
+
+  <!-- CONTAINER -->
+  <div class="relative z-10 max-w-6xl mx-auto px-4">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-4 mt-6 flex items-center justify-between px-6 py-4
+                bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl">
+
+      <h1 class="font-bold text-lg tracking-wide">NeoTech</h1>
+
+      <div class="hidden md:flex gap-8 text-sm text-gray-200">
+        <a class="hover:text-white" href="#">Product</a>
+        <a class="hover:text-white" href="#">Solutions</a>
+        <a class="hover:text-white" href="#">Pricing</a>
+        <a class="hover:text-white" href="#">Docs</a>
+      </div>
+
+      <button class="px-4 py-2 rounded-xl bg-white text-black text-sm font-semibold hover:scale-105 transition">
+        Get Started
+      </button>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="mt-12 grid md:grid-cols-2 gap-10 items-center">
+
+      <!-- LEFT -->
+      <div>
+
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full
+                    bg-white/10 border border-white/20 text-xs text-gray-200">
+          ⚡ New: AI-powered UI system
+        </div>
+
+        <h2 class="mt-6 text-5xl font-bold leading-tight">
+          Build SaaS products <br>
+          with glass UI faster
+        </h2>
+
+        <p class="mt-4 text-gray-300 text-sm">
+          A modern Tailwind CSS design system inspired by Apple, Stripe and Notion.
+          Fully responsive, production-ready UI components.
+        </p>
+
+        <div class="mt-6 flex gap-4">
+          <button class="px-6 py-3 bg-white text-black rounded-xl font-semibold hover:scale-105 transition">
+            Start Free
+          </button>
+          <button class="px-6 py-3 bg-white/10 border border-white/20 rounded-xl hover:bg-white/20 transition">
+            View Docs
+          </button>
+        </div>
+
+      </div>
+
+      <!-- RIGHT (GLASS CARD MOCK) -->
+      <div class="p-6 rounded-3xl bg-white/10 backdrop-blur-xl border border-white/20">
+
+        <div class="space-y-4">
+
+          <div class="h-4 w-1/2 bg-white/20 rounded"></div>
+          <div class="h-4 w-3/4 bg-white/10 rounded"></div>
+          <div class="h-4 w-2/3 bg-white/10 rounded"></div>
+
+          <div class="mt-6 grid grid-cols-3 gap-3">
+            <div class="h-20 bg-white/10 rounded-xl"></div>
+            <div class="h-20 bg-white/10 rounded-xl"></div>
+            <div class="h-20 bg-white/10 rounded-xl"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- LOGOS -->
+    <section class="mt-16 text-center text-gray-400 text-sm">
+      Trusted by modern teams
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-5 gap-6 opacity-70">
+        <div>Stripe</div>
+        <div>Notion</div>
+        <div>OpenAI</div>
+        <div>Linear</div>
+        <div>Vercel</div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="mt-20 grid md:grid-cols-3 gap-6">
+
+      <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20">
+        <h3 class="text-lg font-semibold">⚡ Lightning Fast</h3>
+        <p class="text-sm text-gray-300 mt-2">Optimized Tailwind layout system.</p>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20">
+        <h3 class="text-lg font-semibold">🎨 Premium Design</h3>
+        <p class="text-sm text-gray-300 mt-2">Apple-level glass UI components.</p>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20">
+        <h3 class="text-lg font-semibold">📱 Fully Responsive</h3>
+        <p class="text-sm text-gray-300 mt-2">Works on all devices perfectly.</p>
+      </div>
+
+    </section>
+
+    <!-- PRICING -->
+    <section class="mt-24 text-center">
+
+      <h2 class="text-3xl font-bold">Simple Pricing</h2>
+      <p class="text-gray-400 text-sm mt-2">No hidden fees. Cancel anytime.</p>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+
+        <div class="p-6 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-xl">
+          <h3 class="font-semibold">Starter</h3>
+          <p class="text-2xl mt-2">$0</p>
+          <p class="text-sm text-gray-300 mt-2">Basic features</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white/20 border border-white/30 backdrop-blur-xl scale-105">
+          <h3 class="font-semibold">Pro</h3>
+          <p class="text-2xl mt-2">$19</p>
+          <p class="text-sm text-gray-300 mt-2">Most popular plan</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-xl">
+          <h3 class="font-semibold">Enterprise</h3>
+          <p class="text-2xl mt-2">$49</p>
+          <p class="text-sm text-gray-300 mt-2">For teams</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FAQ (visual only) -->
+    <section class="mt-24">
+      <h2 class="text-2xl font-bold text-center">FAQ</h2>
+
+      <div class="mt-8 space-y-4">
+
+        <div class="p-5 rounded-xl bg-white/10 border border-white/20">
+          What is NeoTech?
+        </div>
+
+        <div class="p-5 rounded-xl bg-white/10 border border-white/20">
+          Is this mobile friendly?
+        </div>
+
+        <div class="p-5 rounded-xl bg-white/10 border border-white/20">
+          Can I use this for real projects?
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-24 text-center text-gray-500 text-sm pb-10">
+      © 2026 NeoTech SaaS. Built with Tailwind CSS.
+    </footer>
+
+  </div>
+
+</body>
+</html>
